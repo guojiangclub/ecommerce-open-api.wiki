@@ -60,7 +60,3 @@ iBrand 社交电商产品正式进入开源过程中了，我们制定了详细�
 - [API 文档](https://www.ibrand.cc/docs/api/v1)
 - [Laravel API 讲解](https://www.ibrand.cc/open/article)
 - [小程序讲解](https://www.ibrand.cc/open/article?course_id=7)
-
-### 讨论交流
-
-![联系我们](https://iyoyo.oss-cn-hangzhou.aliyuncs.com/post/%E4%BA%8C%E7%BB%B4%E7%A0%81.jpg)
